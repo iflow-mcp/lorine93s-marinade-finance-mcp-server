@@ -1,0 +1,9 @@
+[2026-02-27T13:48:42+00:00] [START] 开始执行Marinade Finance MCP Server打包上传任务
+[2026-02-27T13:48:46+00:00] [INFO] 项目语言: nodejs
+[2026-02-27T13:49:15+00:00] [INFO] 包名: @iflow-mcp/lorine93s-marinade-finance-mcp-server
+[2026-02-27T13:50:20+00:00] [INFO] 已设置入口文件可执行权限
+[2026-02-27T13:51:03+00:00] [SUCCESS] 本地测试成功，获取到2个工具
+ENVIRONMENT=TESTNET
+USE_STREAMABLE_HTTP=false
+SOLANA_RPC_URL=https://api.devnet.solana.com
+SOLANA_RPC_URL_DEVNET=https://api.devnet.solana.com
